@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+
+  /* Natural Tones Redefined Emerald: Sage & Pine Greens */
+  --color-emerald-50: #f4f6f4;
+  --color-emerald-100: #e3eae5;
+  --color-emerald-200: #c9d8cf;
+  --color-emerald-300: #a1bdae;
+  --color-emerald-400: #749b88;
+  --color-emerald-500: #4a6c5d; /* Core Organic Green Accent */
+  --color-emerald-600: #3b564a;
+  --color-emerald-700: #2f453c;
+  --color-emerald-800: #263831;
+  --color-emerald-900: #202e29;
+  --color-emerald-950: #0f1714;
+
+  /* Natural Tones Redefined Zinc: Warm Linen, Cream, Stone, and Earthy Charcoal */
+  --color-zinc-50: #faf8f5;   /* Warm linen off-white */
+  --color-zinc-100: #f3f0e7;  /* Soft sand oatmeal */
+  --color-zinc-200: #e6e0d3;  /* Warm stone */
+  --color-zinc-300: #d1c8b7;  /* Oatmeal clay */
+  --color-zinc-400: #b2a694;  /* Soft taupe */
+  --color-zinc-500: #8f8270;  /* Earthy bark */
+  --color-zinc-600: #706456;  /* Forest dirt */
+  --color-zinc-700: #554c41;  /* Deep chestnut */
+  --color-zinc-800: #3b352e;  /* Rich espresso */
+  --color-zinc-900: #221f1a;  /* Dark earth */
+  --color-zinc-950: #12100d;  /* Roasted coffee wood black */
+
+  /* Extra beautiful theme utilities */
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2.25rem;
+  --radius-4xl: 3rem;
+}
+
+/* Custom global refinements */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--color-zinc-50);
+  color: var(--color-zinc-800);
+}
+
+.dark body {
+  background-color: var(--color-zinc-950);
+  color: var(--color-zinc-200);
+}
+
+/* Rounded, soft-shadowed Organic Cards matching the Natural Tones design */
+.natural-card {
+  background-color: #ffffff;
+  border: 1px solid var(--color-zinc-200);
+  border-radius: var(--radius-2xl);
+  box-shadow: 0 4px 20px -2px rgba(85, 78, 64, 0.04);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark .natural-card {
+  background-color: var(--color-zinc-900);
+  border-color: var(--color-zinc-800);
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.35);
+}
+
+.natural-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px -4px rgba(85, 78, 64, 0.08);
+  border-color: var(--color-emerald-300);
+}
+
+.dark .natural-card:hover {
+  box-shadow: 0 12px 30px -4px rgba(0, 0, 0, 0.5);
+  border-color: var(--color-emerald-700);
+}
+
+/* Natural ambient blur overrides */
+.backdrop-blur-md {
+  backdrop-filter: blur(12px);
+}

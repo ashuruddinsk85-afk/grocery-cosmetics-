@@ -1,0 +1,6 @@
+{
+  "name": "Ashur Grocery & Cosmetics",
+  "description": "A premium, fast, and mobile-friendly online grocery and cosmetics store with smart search, product filters, interactive cart, checkout via WhatsApp, and an admin analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
